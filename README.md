@@ -10,11 +10,12 @@
   <img src="https://www.gitskins.com/api/section/aqua-about?username=wiz6767&mode=dark&v=2026-11-11" width="100%" alt="About wizzy: Big O" />
 </picture>
 
-<a href="https://github.com/wiz6767/wiz6767"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=wiz6767&i=0&r=wiz6767&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=wiz6767&i=0&r=wiz6767&mode=dark&v=2026-11-11" width="49%" alt="wiz6767: " /></picture></a> <a href="https://github.com/wiz6767/base-boat-game"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=wiz6767&i=1&r=base-boat-game&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=wiz6767&i=1&r=base-boat-game&mode=dark&v=2026-11-11" width="49%" alt="base-boat-game: the base game that is moddifiable it is a game made with love2d framework and can be changed to have any wrap to make it different" /></picture></a>
+<a href="https://github.com/wiz6767/cpp-showcase"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=wiz6767&i=0&r=cpp-showcase&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=wiz6767&i=0&r=cpp-showcase&mode=dark&v=2026-11-11" width="49%" alt="cpp-showcase: showcase of some of my c++ projects" /></picture></a> <a href="https://github.com/wiz6767/wiz6767"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=wiz6767&i=1&r=wiz6767&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=wiz6767&i=1&r=wiz6767&mode=dark&v=2026-11-11" width="49%" alt="wiz6767: " /></picture></a>
+<a href="https://github.com/wiz6767/base-boat-game"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=wiz6767&i=2&r=base-boat-game&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=wiz6767&i=2&r=base-boat-game&mode=dark&v=2026-11-11" width="49%" alt="base-boat-game: the base game that is moddifiable it is a game made with love2d framework and can be changed to have any wrap to make it different" /></picture></a>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-stack?username=wiz6767&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-stack?username=wiz6767&mode=dark&v=2026-11-11" width="100%" alt="Languages: Lua" />
+  <img src="https://www.gitskins.com/api/section/aqua-stack?username=wiz6767&mode=dark&v=2026-11-11" width="100%" alt="Languages: Lua, C++" />
 </picture>
 
 <picture>
